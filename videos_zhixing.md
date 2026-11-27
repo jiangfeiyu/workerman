@@ -1,6 +1,6 @@
-# 🧭 《知行：技术人的管理之路（第2版）》全景精讲视频课（已更 46 集）
+# 🧭 《知行：技术人的管理之路（第2版）》全景精讲视频课（已更 49 集）
 
-> 基于刘建国《知行：技术人的管理之路（第 2 版）》深度拆解，当前已上线 **46 集**（含原著全 9 章 44 集逐章体系精讲 + 实战特辑）。点击下方任意集数即可在顶部播放器播放；手机端支持**双击画面暂停/继续**、倍速调节与自动连播。
+> 基于刘建国《知行：技术人的管理之路（第 2 版）》深度拆解，当前已上线 **49 集**（含原著全 9 章 44 集逐章体系精讲 + 实战特辑）。点击下方任意集数即可在顶部播放器播放；手机端支持**双击画面暂停/继续**、倍速调节与自动连播。
 
 <div class="video-card ep-player-card" id="ep-player-card">
   <div class="video-card-header">
@@ -118,4 +118,7 @@
 <ul class="ep-grid">
   <li><a class="ep-item" href="zhixing/out/EX01.mp4" data-ep="EX01" data-title="EX01｜全书18个核心模型随身工具箱总索引 (205s)"><span class="ep-badge">EX01</span> <span class="ep-title">全书18个核心模型随身工具箱总索引</span></a></li>
   <li><a class="ep-item" href="zhixing/out/EX02.mp4" data-ep="EX02" data-title="EX02｜职场修罗场5连问与新任TL前90天生存清单 (194s)"><span class="ep-badge">EX02</span> <span class="ep-title">职场修罗场5连问与新任TL前90天生存清单</span></a></li>
+  <li><a class="ep-item" href="zhixing/out/EX03.mp4" data-ep="EX03" data-title="EX03｜AI编程时代(2026)技术竞争力与管理者角色重构 (179s)"><span class="ep-badge">EX03</span> <span class="ep-title">AI编程时代(2026)技术竞争力与管理者角色重构</span></a></li>
+  <li><a class="ep-item" href="zhixing/out/EX04.mp4" data-ep="EX04" data-title="EX04｜人机协同团队怎么分工与建梯队？破解初级工程师消失危机 (188s)"><span class="ep-badge">EX04</span> <span class="ep-title">人机协同团队怎么分工与建梯队？破解初级工程师消失危机</span></a></li>
+  <li><a class="ep-item" href="zhixing/out/EX05.mp4" data-ep="EX05" data-title="EX05｜代码产出暴涨5倍后：AI研发任务管理与防垃圾债机制 (185s)"><span class="ep-badge">EX05</span> <span class="ep-title">代码产出暴涨5倍后：AI研发任务管理与防垃圾债机制</span></a></li>
 </ul>
