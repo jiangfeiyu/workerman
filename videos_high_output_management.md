@@ -1,6 +1,6 @@
-# ⚙️ 《格鲁夫给经理人的第一课》高产出管理视频课（EP01–EP32 原著全篇）
+# ⚙️ 《格鲁夫给经理人的第一课》高产出管理视频课（38 集全）
 
-> 基于英特尔前 CEO 安迪·格鲁夫（Andrew S. Grove）硅谷管理圣经《格鲁夫给经理人的第一课》（*High Output Management*）深度拆解，已上线 **原著全四篇 16 章 + 序言与期末考共 32 集**（总时长约 2.6 小时；后续 6 集实战与 AI 时代高产出特辑持续更新中）。点击下方任意集数即可在顶部播放器播放；手机端支持**双击画面暂停/继续**、倍速调节与自动连播。
+> 基于英特尔前 CEO 安迪·格鲁夫（Andrew S. Grove）硅谷管理圣经《格鲁夫给经理人的第一课》（*High Output Management*）深度拆解，全系列 **38 集完结**（含原著全四篇 16 章 + 序言与期末考 32 集逐章精讲 + 6 集高产出实战工具箱与 AI 时代管理特辑，总时长约 3.1 小时）。点击下方任意集数即可在顶部播放器播放；手机端支持**双击画面暂停/继续**、倍速调节与自动连播。
 
 <div class="video-card ep-player-card" id="ep-player-card">
   <div class="video-card-header">
@@ -138,4 +138,22 @@
 
 <ul class="ep-grid">
   <li><a class="ep-item" href="high-output-management/out/EP32.mp4" data-ep="EP32" data-title="EP32｜【原著终章】培训是经理人最高杠杆的个人职责 + 格鲁夫期末考 (349s)"><span class="ep-badge">EP32</span> <span class="ep-title">【原著终章】培训是经理人最高杠杆的个人职责 + 格鲁夫期末考</span></a></li>
+</ul>
+
+## 实战与 AI 特辑｜高产出实战工具箱与 AI 时代管理特辑（EP33–EP38）
+
+### 全书总控仪表盘与 30 天改造（EP33 - EP34）
+
+<ul class="ep-grid">
+  <li><a class="ep-item" href="high-output-management/out/EP33.mp4" data-ep="EP33" data-title="EP33｜【EX01】一集打包格鲁夫12大高产出核心公式与模型 (326s)"><span class="ep-badge">EP33</span> <span class="ep-title">【EX01】一集打包格鲁夫12大高产出核心公式与模型</span></a></li>
+  <li><a class="ep-item" href="high-output-management/out/EP34.mp4" data-ep="EP34" data-title="EP34｜【EX02】中层经理30天高杠杆改造作战计划 (306s)"><span class="ep-badge">EP34</span> <span class="ep-title">【EX02】中层经理30天高杠杆改造作战计划</span></a></li>
+</ul>
+
+### 2026 AI 时代高产出特辑与三圣合璧（EP35 - EP38）
+
+<ul class="ep-grid">
+  <li><a class="ep-item" href="high-output-management/out/EP35.mp4" data-ep="EP35" data-title="EP35｜【EX03·AI①】AI时代的早餐店流水线：重寻限制步骤与线上检视 (294s)"><span class="ep-badge">EP35</span> <span class="ep-title">【EX03·AI①】AI时代的早餐店流水线：重寻限制步骤与线上检视</span></a></li>
+  <li><a class="ep-item" href="high-output-management/out/EP36.mp4" data-ep="EP36" data-title="EP36｜【EX04·AI②】格鲁夫公式2026升级：AI系统杠杆如何放大10倍产出 (296s)"><span class="ep-badge">EP36</span> <span class="ep-title">【EX04·AI②】格鲁夫公式2026升级：AI系统杠杆如何放大10倍产出</span></a></li>
+  <li><a class="ep-item" href="high-output-management/out/EP37.mp4" data-ep="EP37" data-title="EP37｜【EX05·AI③】用工作成熟度TRM管人也管AI：绝不让客户为幻觉付费 (315s)"><span class="ep-badge">EP37</span> <span class="ep-title">【EX05·AI③】用工作成熟度TRM管人也管AI：绝不让客户为幻觉付费</span></a></li>
+  <li><a class="ep-item" href="high-output-management/out/EP38.mp4" data-ep="EP38" data-title="EP38｜【EX06·终极联动】德鲁克 × 格鲁夫 × 知行：现代管理者终极心法闭环 (274s)"><span class="ep-badge">EP38</span> <span class="ep-title">【EX06·终极联动】德鲁克 × 格鲁夫 × 知行：现代管理者终极心法闭环</span></a></li>
 </ul>
