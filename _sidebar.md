@@ -6,7 +6,7 @@
   * [🧭 知行：技术人的管理之路（50集全）](videos_zhixing.md)
   * [📘 卓有成效的管理者（30集全）](videos_effective_executive.md)
   * [⚙️ 格鲁夫给经理人的第一课（38集全）](videos_high_output_management.md)
-  * [🍃 断舍离（18集全）](videos_danshari.md)
+  * [🍃 断舍离（22集全）](videos_danshari.md)
   * [🟥 Redis 7.2 源码与手写 MiniRedis（46支）](videos_redis.md)
   * [📜 学习铁律与规范](COURSE_RULES.md)
   * [🗺️ 180 关通关总路线图](roadmap.md)

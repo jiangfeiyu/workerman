@@ -1,6 +1,6 @@
-# 🍃 《断舍离》日式侘寂全景精讲视频课（18 集全）
+# 🍃 《断舍离》日式侘寂全景精讲视频课（22 集全）
 
-> 基于日本杂物管理咨询师山下英子经典原著《断舍离》（第一册本体全 4 章 + 推荐序与导论）深度拆解，全系列 **18 集完结**（含原著全 4 章 14 集逐章精讲 + 4 集现代实战与数字/AI 时代特辑，总时长约 1.2 小时）。点击下方任意集数即可在顶部播放器播放；手机端支持**双击画面暂停/继续**、倍速调节与自动连播。
+> 基于日本杂物管理咨询师山下英子经典原著《断舍离》（第一册本体全 4 章 + 推荐序与导论）深度拆解，全系列 **22 集完结**（含原著全 4 章 14 集逐章精讲 + 4 集现代数字/AI 特辑 + 4 集后台技术管理实战延申特辑，总时长约 1.4 小时）。点击下方任意集数即可在顶部播放器播放；手机端支持**双击画面暂停/继续**、倍速调节与自动连播。
 
 <div class="video-card ep-player-card" id="ep-player-card">
   <div class="video-card-header">
@@ -68,4 +68,13 @@
   <li><a class="ep-item" href="danshari/out/EP16.mp4" data-ep="EP16" data-title="EP16｜【EX02】数字断舍离：清理手机500个App、上万张截图与99+未读群 (201s)"><span class="ep-badge">EP16</span> <span class="ep-title">【EX02】数字断舍离：清理手机500个App、上万张截图与99+未读群</span></a></li>
   <li><a class="ep-item" href="danshari/out/EP17.mp4" data-ep="EP17" data-title="EP17｜【EX03·AI时代】AI内容爆炸时代：守住大脑的“7·5·1呼吸空间” (234s)"><span class="ep-badge">EP17</span> <span class="ep-title">【EX03·AI时代】AI内容爆炸时代：守住大脑的“7·5·1呼吸空间”</span></a></li>
   <li><a class="ep-item" href="danshari/out/EP18.mp4" data-ep="EP18" data-title="EP18｜【EX04·终极联动】从物品断舍离到目标与精力断舍离：德鲁克 × 山下英子 (210s)"><span class="ep-badge">EP18</span> <span class="ep-title">【EX04·终极联动】从物品断舍离到目标与精力断舍离：德鲁克 × 山下英子</span></a></li>
+</ul>
+
+## 第三部分｜技术管理实战延申特辑（EP19–EP22）
+
+<ul class="ep-grid">
+  <li><a class="ep-item" href="danshari/out/EP19.mp4" data-ep="EP19" data-title="EP19｜【职场延申①】别把架构活成“污泥储水槽”：遗留代码、僵尸接口与技术债断舍离 (235s)"><span class="ep-badge">EP19</span> <span class="ep-title">【职场延申①】别把架构活成“污泥储水槽”：遗留代码、僵尸接口与技术债断舍离</span></a></li>
+  <li><a class="ep-item" href="danshari/out/EP20.mp4" data-ep="EP20" data-title="EP20｜【职场延申②】从“每个人都很急”到“出之美学”：多业务线插队与需求池 1 out 1 in (226s)"><span class="ep-badge">EP20</span> <span class="ep-title">【职场延申②】从“每个人都很急”到“出之美学”：多业务线插队与需求池 1 out 1 in</span></a></li>
+  <li><a class="ep-item" href="danshari/out/EP21.mp4" data-ep="EP21" data-title="EP21｜【职场延申③】技术转管理的“放手之痛”：告别“自己写最快”执念，把过程空间还给下属 (230s)"><span class="ep-badge">EP21</span> <span class="ep-title">【职场延申③】技术转管理的“放手之痛”：告别“自己写最快”执念，把过程空间还给下属</span></a></li>
+  <li><a class="ep-item" href="danshari/out/EP22.mp4" data-ep="EP22" data-title="EP22｜【职场延申④】清理管理者的“心理废品”：告别脑内小剧场、拉群救火与沟通留白 (235s)"><span class="ep-badge">EP22</span> <span class="ep-title">【职场延申④】清理管理者的“心理废品”：告别脑内小剧场、拉群救火与沟通留白</span></a></li>
 </ul>
